@@ -13,9 +13,9 @@ Si el usuario se encuentra autenticado puede modificar los siguientes datos del 
   * Nombre
   * Apellido
   * Ocupacion
-2. [[2]]
+2. [[Editar Hero Background]]
   * Imagen de fondo del hero
-3. [[Redes]]
+3. [[Redes Sociales]]
   * Redes sociales
 ## Imagenes de la vista del hero
 * **Hero**
