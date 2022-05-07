@@ -9,11 +9,14 @@ Seccion de bienvenida del portfolio
 ## Usos
 Si el usuario se encuentra autenticado puede modificar los siguientes datos del portfolio
 
-* Nombre
-* Apellido
-* Ocupacion
-* Imagen de fondo del hero
-* Redes sociales
+1. [[Editar Hero]]
+  * Nombre
+  * Apellido
+  * Ocupacion
+2. [[2]]
+  * Imagen de fondo del hero
+3. [[Redes]]
+  * Redes sociales
 ## Imagenes de la vista del hero
 * **Hero**
     
